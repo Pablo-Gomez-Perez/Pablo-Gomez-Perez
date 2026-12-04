@@ -1,0 +1,35 @@
+name: Refresh profile cards
+
+on:
+  schedule:
+    - cron: "27 11 * * *" # Every day, UTC (GitHub may delay scheduled runs)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-cards
+  cancel-in-progress: false
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v4
+
+      - name: Generate blue profile cards
+        uses: seijikohara/profile-cards-action@v1
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          username: Pablo-Gomez-Perez
+          cards: overview,languages,momentum
+          layout: split
+          output-dir: assets/github-cards
+          themes: light,dark
+          palette: blue
+          language-limit: 6
+          commit: true
+          commit-message: "chore(profile): refresh GitHub charts [skip ci]"
+
