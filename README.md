@@ -1,375 +1,155 @@
-# Hey, I'm Pablo 👋
+<div align="center">
 
-### Software developer · Public accountant · Occasional baker
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0B1526,50:17375E,100:31708E&amp;height=205&amp;section=header&amp;text=Pablo%20G%C3%B3mez%20P%C3%A9rez&amp;fontSize=38&amp;fontColor=FFFFFF&amp;fontAlignY=35&amp;desc=Software%20Developer%20%7C%20Public%20Accountant&amp;descSize=17&amp;descAlignY=57&amp;animation=fadeIn" alt="Pablo Gómez Pérez — Software Developer and Public Accountant" />
 
-I build software because I enjoy turning **problems, ideas, and technical curiosities into working systems**.
+### Building software, exploring hardware, solving real problems.
 
-Currently somewhere between:
+**Software engineering** &nbsp;·&nbsp; **Business applications** &nbsp;·&nbsp; **Digital electronics**
 
-`Backend` · `Business Software` · `RISC-V` · `FPGA` · `Developer Tools` · `Accounting` · `Bread`
+<a href="https://github.com/Pablo-Gomez-Perez"><img src="https://img.shields.io/badge/GitHub-16283F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/pablo-gomez-perez-a8b8a2119/"><img src="https://img.shields.io/badge/LinkedIn-245C81?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
+<img src="https://img.shields.io/badge/Chiapas-Mexico-31708E?style=for-the-badge" alt="Chiapas, Mexico" />
 
-<br>
+</div>
 
-## 🛠️ What I'm building
+## About me
 
-```text
-┌──────────────────────────────────────────────────┐
-│                  PUBLIC WORKSHOP                 │
-├───────────────┬──────────────────────────────────┤
-│ 🧾 Business   │ KathERP                          │
-│ 🧠 Fiscal     │ Fiscal Intelligence Assistant    │
-│ ⚙️ Hardware   │ Tectuinno / RISC-V               │
-│ 🧰 Tooling    │ HDL / Verilog Developer Tools    │
-│ 🥖 Side quest │ Occasionally debugging bread     │
-└───────────────┴──────────────────────────────────┘
-```
+I'm a **software developer** and **public accountant**. I like building applications where software has to make sense beyond the code: accounting, business operations, document traceability, and the tools developers use to get things done.
 
-Some projects solve problems I already know.
+I genuinely enjoy programming. I use AI-assisted tools when they are useful, but **when time allows, I prefer working without agents or AI**. That's how I learned, and solving a problem myself is often the most interesting part of the work.
 
-Some are things I wish existed.
+Digital electronics is another favorite hobby of mine — especially **RISC-V, Verilog/SystemVerilog and FPGA**. Outside engineering, I occasionally bake bread.
 
-And some start because I ask myself:
+<div align="center">
 
-> **“How hard could it be to build this?”**
+<img src="https://img.shields.io/badge/Software-Engineering-17375E?style=flat-square" alt="Software engineering" />
+<img src="https://img.shields.io/badge/Accounting-Business%20Systems-245C81?style=flat-square" alt="Accounting and business systems" />
+<img src="https://img.shields.io/badge/Electronics-Digital%20Hardware-31708E?style=flat-square" alt="Digital hardware" />
 
-...which usually turns out to be a dangerous question.
+</div>
 
 ---
 
-## 🚧 Current projects
+## Selected projects
 
-### 🧾 KathERP
+<table>
+<tr>
+<td width="50%" valign="top">
 
-I'm currently building **KathERP**, an ERP focused on real business operations.
+### [Visor CFDI XML](https://github.com/Pablo-Gomez-Perez/visor-cfdi-xml)
 
-The idea comes directly from my accounting background and from seeing how small and medium-sized businesses actually operate: sales, purchases, inventory, cash flow, receivables, expenses, controls, reporting, and all the small inconsistencies that eventually become large problems.
+<img src="https://img.shields.io/badge/FOCUS-Fiscal%20%26%20Financial%20Software-245C81?style=flat-square" alt="Fiscal and financial software" />
 
-The goal is not simply to build another CRUD-heavy ERP.
+A Java desktop application for managing Mexican electronic tax documents (**CFDI**): bulk XML imports, document classification, advanced queries and traceability between invoices, payments and credit notes.
 
-I want to build software that understands the operational context behind the data.
+A project where my experience in **accounting** directly informs software design.
 
----
+`Java 17` `Swing` `Hibernate` `JDBC` `MySQL 8`
 
-### 🧠 Fiscal Intelligence
+[**Explore repository →**](https://github.com/Pablo-Gomez-Perez/visor-cfdi-xml)
 
-KathERP is also laying the technical foundation for something larger.
+</td>
+<td width="50%" valign="top">
 
-I'm working toward a fiscal intelligence platform focused on Mexican businesses and accounting firms.
+### [Tectuinno](https://github.com/TectuinnoOF)
 
-Some of the problems I want to tackle include:
+<img src="https://img.shields.io/badge/FOCUS-RISC--V%20%26%20FPGA-31708E?style=flat-square" alt="RISC-V and FPGA" />
 
-* CFDI analysis and reconciliation
-* Bank transaction reconciliation
-* Tax calculation and simulation
-* Preventive fiscal auditing
-* Detection of inconsistencies and unusual transactions
-* Financial and operational analysis
-* Automation of repetitive accounting workflows
-* AI-assisted interpretation of fiscal information
+I continue working on **Tectuinno**, an ecosystem connecting RISC-V-based digital hardware, FPGA development and software tools.
 
-Basically, I want software to help accountants find problems **before the SAT does**.
+I enjoy the intersection of **Java desktop tooling**, assembly-language processing, machine-code generation and serial communication.
 
----
+`RISC-V` `SystemVerilog` `FPGA` `Java` `UART`
 
-### ⚙️ Tectuinno
+[**Tectuinno organization →**](https://github.com/TectuinnoOF) · [**IDE repository →**](https://github.com/Pablo-Gomez-Perez/tectuinno-IDE)
 
-I also work on **Tectuinno**, a RISC-V-based technology ecosystem that combines software, digital hardware, FPGA development, and developer tooling.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-Some of the work I've been involved with includes:
+### [Kath ERP](https://github.com/Pablo-Gomez-Perez/Kath_ERP)
 
-* Custom RISC-V microcontrollers
-* FPGA implementations
-* Java desktop tooling
-* Assembly language processing
-* Lexical, syntactic, and semantic analysis
-* Assembly-to-machine-code translation
-* UART and serial communication
-* Hardware/software integration
-* Tools for interacting with custom digital hardware
+<img src="https://img.shields.io/badge/FOCUS-Business%20Applications-245C81?style=flat-square" alt="Business applications" />
 
-Some of these projects live outside this profile under the **Tectuinno GitHub organization**.
+Software for inventory, sales, cash movements and accounting-oriented controls.
 
-🔗 [github.com/TectuinnoOF](https://github.com/TectuinnoOF)
+I care about the **business process behind every transaction**, not just whether an endpoint returns a successful response.
 
----
+`Java` `SQL` `Desktop` `Business logic`
 
-### 🧰 HDL Developer Tooling
+[**Explore repository →**](https://github.com/Pablo-Gomez-Perez/Kath_ERP)
 
-One of the ideas I'm particularly interested in exploring is a modern development environment for **Verilog and SystemVerilog**.
+</td>
+<td width="50%" valign="top">
 
-Something inspired by tools like Cursor, but designed around digital hardware development.
+### [Digital electronics experiments](https://github.com/Pablo-Gomez-Perez?tab=repositories)
 
-Not just:
+<img src="https://img.shields.io/badge/FOCUS-Learning%20by%20Building-31708E?style=flat-square" alt="Learning by building" />
 
-```text
-AI autocomplete + text editor
-```
+Small projects and experiments in digital logic, UART, microcontrollers and low-level programming. Some are useful tools; others exist simply because I wanted to understand something firsthand.
 
-but something closer to:
+`Verilog` `SystemVerilog` `UART` `Embedded`
 
-```text
-Verilog / SystemVerilog
-        │
-        ▼
-┌─────────────────────┐
-│   AI-assisted IDE   │
-├─────────────────────┤
-│ Code understanding  │
-│ HDL generation      │
-│ Simulation          │
-│ Waveform analysis   │
-│ Linting             │
-│ Testbench creation  │
-│ Debugging           │
-│ FPGA workflows      │
-└─────────────────────┘
-        │
-        ▼
- Simulation / FPGA / ASIC
-```
+[**UART transmitter →**](https://github.com/Pablo-Gomez-Perez/fsm_uart_tx) · [**SystemVerilog decoder →**](https://github.com/Pablo-Gomez-Perez/Decoder-sysverilog)
 
-Still an idea under exploration.
-
-But definitely one I want to build.
+</td>
+</tr>
+</table>
 
 ---
 
-## 💻 Things I enjoy building
+## My toolkit
 
-I tend to gravitate toward projects involving:
+<div align="center">
 
-* Backend systems
-* Business software
-* APIs and integrations
-* Database-heavy applications
-* Developer tools
-* Compilers, assemblers, and parsers
-* Hardware/software integration
-* Embedded and low-level systems
-* Automation
-* AI-assisted software
-* Things that probably don't need to exist but would be interesting to build anyway
+**Backend & desktop applications**
 
-I have a particular interest in software that intersects with another domain.
+<img src="https://skillicons.dev/icons?i=java,spring,cs,maven&amp;theme=dark" alt="Java, Spring, C sharp, Maven" />
 
-Accounting is one.
+**Data & development tools**
 
-Digital hardware is another.
+<img src="https://skillicons.dev/icons?i=mysql,docker,git,linux,github&amp;theme=dark" alt="MySQL, Docker, Git, Linux, GitHub" />
 
-And apparently bread is too.
+**Web technologies**
 
----
+<img src="https://skillicons.dev/icons?i=angular,html,css,js&amp;theme=dark" alt="Angular, HTML, CSS, JavaScript" />
 
-## 🧱 Mostly working with
+<br />
 
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="45" height="45" alt="Java" title="Java"/>
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" width="45" height="45" alt="Spring" title="Spring Boot"/>
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="45" height="45" alt="C#" title="C#"/>
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="45" height="45" alt="MySQL" title="MySQL"/>
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" width="45" height="45" alt="SQL Server" title="SQL Server"/>
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="45" height="45" alt="Git" title="Git"/>
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="45" height="45" alt="Linux" title="Linux"/>
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="45" height="45" alt="GitHub" title="GitHub"/>
-</p>
+<img src="https://img.shields.io/badge/SQL%20Server-17375E?style=flat-square" alt="SQL Server" />
+<img src="https://img.shields.io/badge/JPA%20%2F%20Hibernate-245C81?style=flat-square" alt="JPA / Hibernate" />
+<img src="https://img.shields.io/badge/REST%20APIs-31708E?style=flat-square" alt="REST APIs" />
+<img src="https://img.shields.io/badge/Verilog%20%2F%20SystemVerilog-17375E?style=flat-square" alt="Verilog / SystemVerilog" />
+<img src="https://img.shields.io/badge/RISC--V%20%2F%20FPGA-245C81?style=flat-square" alt="RISC-V / FPGA" />
 
-### Backend & business systems
-
-`Java 17/21` · `Spring Boot` · `Spring Data JPA` · `Hibernate` · `REST APIs` · `Maven`
-
-### Data
-
-`SQL` · `MySQL` · `MariaDB` · `SQL Server` · `Stored Procedures` · `Relational Modeling`
-
-### Software engineering
-
-`Git` · `Linux` · `APIs` · `Debugging` · `System Design` · `Technical Documentation`
-
-### Hardware & low-level
-
-`RISC-V` · `Verilog` · `SystemVerilog` · `FPGA` · `UART` · `Serial Communication`
-
-I care more about **understanding and building useful systems** than collecting technologies.
+</div>
 
 ---
 
-## 🧩 Software + real-world problems
+## GitHub activity
 
-I originally studied and worked as a **Public Accountant**.
+<div align="center">
 
-That background changed the way I think about software.
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Pablo-Gomez-Perez&amp;show_icons=true&amp;hide_border=true&amp;include_all_commits=true&amp;bg_color=0B1526&amp;title_color=76B6D2&amp;text_color=DCE7F3&amp;icon_color=53A7C7" alt="GitHub statistics" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pablo-Gomez-Perez&amp;layout=compact&amp;langs_count=6&amp;hide_border=true&amp;bg_color=0B1526&amp;title_color=76B6D2&amp;text_color=DCE7F3" alt="Programming languages in public repositories" />
 
-A business system isn't just:
+<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=Pablo-Gomez-Perez&amp;bg_color=0B1526&amp;color=DCE7F3&amp;line=53A7C7&amp;point=76B6D2&amp;area_color=245C81&amp;area=true&amp;hide_border=true" alt="Public GitHub contribution activity" />
 
-```text
-Controller → Service → Repository → Database
-```
+</div>
 
-Behind that code there is usually something more like:
-
-```text
-Customer
-   │
-   ▼
-Sale
-   │
-   ├──────► Inventory movement
-   │
-   ├──────► Accounts receivable
-   │
-   ├──────► Bank transaction
-   │
-   ├──────► Accounting record
-   │
-   └──────► Tax consequence
-```
-
-Understanding those relationships makes building business software much more interesting to me.
-
-It also means I tend to ask questions like:
-
-> What actually happens in the business when this endpoint executes?
-
-rather than only:
-
-> Does the endpoint return 200?
+<sub>Charts are provided by external services and may occasionally fail to load. Language percentages reflect public repository contents, not professional proficiency or private and organization work.</sub>
 
 ---
 
-## 🧪 Projects outside this profile
+<div align="center">
 
-Not everything I work on lives under this GitHub account.
+### A place to build, experiment and keep learning.
 
-Some projects belong to organizations or collaborative repositories.
+Some projects solve problems I've encountered at work. Others start because I want to understand how something works. **I enjoy both.**
 
-### Tectuinno
+<sub>Based in Chiapas, Mexico · Open to thoughtful engineering conversations and occasional opportunities; not actively job hunting.</sub>
 
-A RISC-V ecosystem involving custom hardware, FPGA implementations, developer tools, and educational projects.
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0B1526,50:17375E,100:31708E&amp;height=90&amp;section=footer" alt="Blue footer wave" />
 
-Some of the software work includes:
-
-* Java-based IDE tooling
-* Assembly parsing and validation
-* Machine-code generation
-* Serial communication
-* FPGA interaction
-* Hardware testing utilities
-
-🔗 [Tectuinno on GitHub](https://github.com/TectuinnoOF)
-
----
-
-## 🥖 About the bread thing
-
-Yes, I also bake bread.
-
-Not professionally in software terms.
-
-Professionally in actual bread terms.
-
-And there are an unreasonable number of similarities between baking and programming:
-
-```text
-Change one variable
-        │
-        ▼
-Everything behaves differently
-        │
-        ▼
-Try to understand why
-        │
-        ▼
-Change another variable
-        │
-        ▼
-Something else breaks
-```
-
-The main difference is that debugging dough smells significantly better.
-
----
-
-## 🧭 Why this GitHub exists
-
-Not really as a portfolio.
-
-### More as a public workshop.
-
-Some repositories are serious products.
-
-Some are experiments.
-
-Some exist because I needed a tool.
-
-Some exist because I wanted to understand how something worked.
-
-Some exist because an idea sounded interesting at 2 AM.
-
-And some will probably never be finished.
-
-That's part of the fun.
-
-I like having a place where I can look back and see not only what I know, but **what I was curious enough to build**.
-
----
-
-## 📊 GitHub
-
-<p align="left">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=Pablo-Gomez-Perez&show_icons=true&hide_title=true&include_all_commits=true"
-    alt="Pablo's GitHub stats"
-  />
-</p>
-
-<details>
-<summary><strong>Languages across my public repositories</strong></summary>
-
-<br>
-
-<p align="left">
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pablo-Gomez-Perez&layout=compact&langs_count=8"
-    alt="Most used languages"
-  />
-</p>
-
-<sub>
-GitHub language statistics represent repository composition, not necessarily my current technical focus.
-</sub>
-
-</details>
-
----
-
-## 🤝 Let's connect
-
-I'm always interested in talking about:
-
-`Software` · `Business Systems` · `Accounting Tech` · `RISC-V` · `FPGA` · `Developer Tools` · `Interesting Ideas`
-
-<p align="left">
-  <a href="https://linkedin.com/in/pablo-gomez-perez">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="34" height="34" alt="LinkedIn" title="LinkedIn"/>
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/Pablo-Gomez-Perez">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="34" height="34" alt="GitHub" title="GitHub"/>
-  </a>
-</p>
-
-📍 Tuxtla Gutiérrez, Chiapas, Mexico
-💻 Software Developer
-🧾 Public Accountant
-🥖 Occasional baker
-
----
-
-> **Build things. Understand them. Break them. Fix them. Learn something. Repeat.**
+</div>
